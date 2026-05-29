@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "configvecrypt",
+        "uuid": 1602125,
+        "checksum": "6eyci"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "production"
+    }
+}
